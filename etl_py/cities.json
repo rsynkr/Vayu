@@ -1,0 +1,686 @@
+[
+  {
+    "id": "delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "region": "north",
+    "code": "DEL"
+  },
+  {
+    "id": "mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "region": "west",
+    "code": "BOM"
+  },
+  {
+    "id": "kolkata",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "region": "east",
+    "code": "CCU"
+  },
+  {
+    "id": "chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "region": "south",
+    "code": "MAA"
+  },
+  {
+    "id": "bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "region": "south",
+    "code": "BLR"
+  },
+  {
+    "id": "hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "region": "south",
+    "code": "HYD"
+  },
+  {
+    "id": "ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "region": "west",
+    "code": "AMD"
+  },
+  {
+    "id": "pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "region": "west",
+    "code": "PNQ"
+  },
+  {
+    "id": "surat",
+    "city": "Surat",
+    "state": "Gujarat",
+    "lat": 21.1702,
+    "lon": 72.8311,
+    "region": "west",
+    "code": "STV"
+  },
+  {
+    "id": "jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "region": "north",
+    "code": "JAI"
+  },
+  {
+    "id": "lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "region": "north",
+    "code": "LKO"
+  },
+  {
+    "id": "kanpur",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "lat": 26.4499,
+    "lon": 80.3319,
+    "region": "north",
+    "code": "KNU"
+  },
+  {
+    "id": "nagpur",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "lat": 21.1458,
+    "lon": 79.0882,
+    "region": "central",
+    "code": "NAG"
+  },
+  {
+    "id": "indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "region": "central",
+    "code": "IDR"
+  },
+  {
+    "id": "bhopal",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "region": "central",
+    "code": "BHO"
+  },
+  {
+    "id": "visakhapatnam",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "lat": 17.6868,
+    "lon": 83.2185,
+    "region": "south",
+    "code": "VTZ"
+  },
+  {
+    "id": "patna",
+    "city": "Patna",
+    "state": "Bihar",
+    "lat": 25.5941,
+    "lon": 85.1376,
+    "region": "east",
+    "code": "PAT"
+  },
+  {
+    "id": "vadodara",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "lat": 22.3072,
+    "lon": 73.1812,
+    "region": "west",
+    "code": "BDQ"
+  },
+  {
+    "id": "ghaziabad",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "lat": 28.6692,
+    "lon": 77.4538,
+    "region": "north",
+    "code": "GZB"
+  },
+  {
+    "id": "ludhiana",
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "lat": 30.901,
+    "lon": 75.8573,
+    "region": "north",
+    "code": "LDH"
+  },
+  {
+    "id": "agra",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "lat": 27.1767,
+    "lon": 78.0081,
+    "region": "north",
+    "code": "AGR"
+  },
+  {
+    "id": "nashik",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "region": "west",
+    "code": "ISK"
+  },
+  {
+    "id": "faridabad",
+    "city": "Faridabad",
+    "state": "Haryana",
+    "lat": 28.4089,
+    "lon": 77.3178,
+    "region": "north",
+    "code": "FBD"
+  },
+  {
+    "id": "meerut",
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "lat": 28.9845,
+    "lon": 77.7064,
+    "region": "north",
+    "code": "MEU"
+  },
+  {
+    "id": "rajkot",
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "lat": 22.3039,
+    "lon": 70.8022,
+    "region": "west",
+    "code": "RAJ"
+  },
+  {
+    "id": "varanasi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "lat": 25.3176,
+    "lon": 82.9739,
+    "region": "north",
+    "code": "VNS"
+  },
+  {
+    "id": "srinagar",
+    "city": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "lat": 34.0837,
+    "lon": 74.7973,
+    "region": "north",
+    "code": "SXR"
+  },
+  {
+    "id": "dhanbad",
+    "city": "Dhanbad",
+    "state": "Jharkhand",
+    "lat": 23.7957,
+    "lon": 86.4304,
+    "region": "east",
+    "code": "DHN"
+  },
+  {
+    "id": "amritsar",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "lat": 31.634,
+    "lon": 74.8723,
+    "region": "north",
+    "code": "ASR"
+  },
+  {
+    "id": "prayagraj",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "lat": 25.4358,
+    "lon": 81.8463,
+    "region": "north",
+    "code": "PRY"
+  },
+  {
+    "id": "ranchi",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "lat": 23.3441,
+    "lon": 85.3096,
+    "region": "east",
+    "code": "IXR"
+  },
+  {
+    "id": "howrah",
+    "city": "Howrah",
+    "state": "West Bengal",
+    "lat": 22.5958,
+    "lon": 88.2636,
+    "region": "east",
+    "code": "HWH"
+  },
+  {
+    "id": "coimbatore",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "region": "south",
+    "code": "CJB"
+  },
+  {
+    "id": "jabalpur",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "region": "central",
+    "code": "JLR"
+  },
+  {
+    "id": "gwalior",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "region": "central",
+    "code": "GWL"
+  },
+  {
+    "id": "vijayawada",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "lat": 16.5062,
+    "lon": 80.648,
+    "region": "south",
+    "code": "VGA"
+  },
+  {
+    "id": "jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "lat": 26.2389,
+    "lon": 73.0243,
+    "region": "north",
+    "code": "JDH"
+  },
+  {
+    "id": "madurai",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "lat": 9.9252,
+    "lon": 78.1198,
+    "region": "south",
+    "code": "IXM"
+  },
+  {
+    "id": "raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "lat": 21.2514,
+    "lon": 81.6296,
+    "region": "central",
+    "code": "RPR"
+  },
+  {
+    "id": "kota",
+    "city": "Kota",
+    "state": "Rajasthan",
+    "lat": 25.2138,
+    "lon": 75.8648,
+    "region": "north",
+    "code": "KTU"
+  },
+  {
+    "id": "chandigarh",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "lat": 30.7333,
+    "lon": 76.7794,
+    "region": "north",
+    "code": "IXC"
+  },
+  {
+    "id": "guwahati",
+    "city": "Guwahati",
+    "state": "Assam",
+    "lat": 26.1445,
+    "lon": 91.7362,
+    "region": "northeast",
+    "code": "GAU"
+  },
+  {
+    "id": "solapur",
+    "city": "Solapur",
+    "state": "Maharashtra",
+    "lat": 17.6599,
+    "lon": 75.9064,
+    "region": "west",
+    "code": "SSE"
+  },
+  {
+    "id": "hubballi",
+    "city": "Hubballi",
+    "state": "Karnataka",
+    "lat": 15.3647,
+    "lon": 75.124,
+    "region": "south",
+    "code": "HBX"
+  },
+  {
+    "id": "tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "lat": 10.7905,
+    "lon": 78.7047,
+    "region": "south",
+    "code": "TRZ"
+  },
+  {
+    "id": "bareilly",
+    "city": "Bareilly",
+    "state": "Uttar Pradesh",
+    "lat": 28.367,
+    "lon": 79.4304,
+    "region": "north",
+    "code": "BEK"
+  },
+  {
+    "id": "mysuru",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "lat": 12.2958,
+    "lon": 76.6394,
+    "region": "south",
+    "code": "MYQ"
+  },
+  {
+    "id": "gurugram",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "lat": 28.4595,
+    "lon": 77.0266,
+    "region": "north",
+    "code": "GGN"
+  },
+  {
+    "id": "aligarh",
+    "city": "Aligarh",
+    "state": "Uttar Pradesh",
+    "lat": 27.8974,
+    "lon": 78.088,
+    "region": "north",
+    "code": "ALG"
+  },
+  {
+    "id": "jalandhar",
+    "city": "Jalandhar",
+    "state": "Punjab",
+    "lat": 31.326,
+    "lon": 75.5762,
+    "region": "north",
+    "code": "JUC"
+  },
+  {
+    "id": "bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "lat": 20.2961,
+    "lon": 85.8245,
+    "region": "east",
+    "code": "BBI"
+  },
+  {
+    "id": "salem",
+    "city": "Salem",
+    "state": "Tamil Nadu",
+    "lat": 11.6643,
+    "lon": 78.146,
+    "region": "south",
+    "code": "SXV"
+  },
+  {
+    "id": "warangal",
+    "city": "Warangal",
+    "state": "Telangana",
+    "lat": 17.9689,
+    "lon": 79.5941,
+    "region": "south",
+    "code": "WGC"
+  },
+  {
+    "id": "guntur",
+    "city": "Guntur",
+    "state": "Andhra Pradesh",
+    "lat": 16.3067,
+    "lon": 80.4365,
+    "region": "south",
+    "code": "GTR"
+  },
+  {
+    "id": "noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "lat": 28.5355,
+    "lon": 77.391,
+    "region": "north",
+    "code": "NOI"
+  },
+  {
+    "id": "dehradun",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "lat": 30.3165,
+    "lon": 78.0322,
+    "region": "north",
+    "code": "DED"
+  },
+  {
+    "id": "shimla",
+    "city": "Shimla",
+    "state": "Himachal Pradesh",
+    "lat": 31.1048,
+    "lon": 77.1734,
+    "region": "north",
+    "code": "SLV"
+  },
+  {
+    "id": "kochi",
+    "city": "Kochi",
+    "state": "Kerala",
+    "lat": 9.9312,
+    "lon": 76.2673,
+    "region": "south",
+    "code": "COK"
+  },
+  {
+    "id": "thiruvananthapuram",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "lat": 8.5241,
+    "lon": 76.9366,
+    "region": "south",
+    "code": "TRV"
+  },
+  {
+    "id": "imphal",
+    "city": "Imphal",
+    "state": "Manipur",
+    "lat": 24.817,
+    "lon": 93.9368,
+    "region": "northeast",
+    "code": "IMF"
+  },
+  {
+    "id": "shillong",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "lat": 25.5788,
+    "lon": 91.8933,
+    "region": "northeast",
+    "code": "SHL"
+  },
+  {
+    "id": "aizawl",
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "lat": 23.7271,
+    "lon": 92.7176,
+    "region": "northeast",
+    "code": "AJL"
+  },
+  {
+    "id": "itanagar",
+    "city": "Itanagar",
+    "state": "Arunachal Pradesh",
+    "lat": 27.0844,
+    "lon": 93.6053,
+    "region": "northeast",
+    "code": "HGI"
+  },
+  {
+    "id": "gangtok",
+    "city": "Gangtok",
+    "state": "Sikkim",
+    "lat": 27.3389,
+    "lon": 88.6065,
+    "region": "northeast",
+    "code": "PYG"
+  },
+  {
+    "id": "panaji",
+    "city": "Panaji",
+    "state": "Goa",
+    "lat": 15.4909,
+    "lon": 73.8278,
+    "region": "west",
+    "code": "GOI"
+  },
+  {
+    "id": "puducherry",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "lat": 11.9416,
+    "lon": 79.8083,
+    "region": "south",
+    "code": "PNY"
+  },
+  {
+    "id": "port-blair",
+    "city": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "lat": 11.6234,
+    "lon": 92.7265,
+    "region": "island",
+    "code": "IXZ"
+  },
+  {
+    "id": "leh",
+    "city": "Leh",
+    "state": "Ladakh",
+    "lat": 34.1526,
+    "lon": 77.5771,
+    "region": "north",
+    "code": "IXL"
+  },
+  {
+    "id": "silchar",
+    "city": "Silchar",
+    "state": "Assam",
+    "lat": 24.8333,
+    "lon": 92.7789,
+    "region": "northeast",
+    "code": "IXS"
+  },
+  {
+    "id": "rourkela",
+    "city": "Rourkela",
+    "state": "Odisha",
+    "lat": 22.2604,
+    "lon": 84.8536,
+    "region": "east",
+    "code": "RRK"
+  },
+  {
+    "id": "bilaspur",
+    "city": "Bilaspur",
+    "state": "Chhattisgarh",
+    "lat": 22.0797,
+    "lon": 82.1391,
+    "region": "central",
+    "code": "PAB"
+  },
+  {
+    "id": "saharanpur",
+    "city": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "lat": 29.968,
+    "lon": 77.5552,
+    "region": "north",
+    "code": "SRE"
+  },
+  {
+    "id": "gorakhpur",
+    "city": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "lat": 26.7606,
+    "lon": 83.3732,
+    "region": "north",
+    "code": "GOP"
+  },
+  {
+    "id": "bikaner",
+    "city": "Bikaner",
+    "state": "Rajasthan",
+    "lat": 28.0229,
+    "lon": 73.3119,
+    "region": "north",
+    "code": "BKN"
+  },
+  {
+    "id": "amravati",
+    "city": "Amravati",
+    "state": "Maharashtra",
+    "lat": 20.9374,
+    "lon": 77.7796,
+    "region": "west",
+    "code": "AVR"
+  },
+  {
+    "id": "puri",
+    "city": "Puri",
+    "state": "Odisha",
+    "lat": 19.8135,
+    "lon": 85.8312,
+    "region": "east",
+    "code": "PURI"
+  }
+]

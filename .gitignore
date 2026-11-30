@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build output (rebuilt by `npm run build`)
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+
+# Local database — derived artefact, rebuilt by the ETL on first run
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs and OS noise
+*.log
+npm-debug.log*
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# Word lock files and temp files
+report/~$*
+~$*
+*.tmp
+
+# Original report template (the submitted report is tracked)
+report/DEVL_Jury Report (1).docx

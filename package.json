@@ -1,0 +1,44 @@
+{
+  "name": "vayu-aqi-intelligence",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "VAYU — Air Quality Intelligence Dashboard for India",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "cross-env NODE_ENV=production tsx server/index.ts",
+    "etl": "tsx server/cli/etl.ts",
+    "check": "tsx scripts/check-aqi.ts && node scripts/py.mjs scripts/check_etl.py",
+    "db:reset": "tsx server/cli/reset.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "gsap": "^3.13.0",
+    "maplibre-gl": "^5.9.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "recharts": "^3.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/express": "^5.0.3",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24.7.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9"
+  }
+}
